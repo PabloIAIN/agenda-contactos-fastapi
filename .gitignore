@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+webdevpy/
+.venv
+
+# Base de datos SQLite
+*.db
+*.sqlite
+*.sqlite3
+agenda.db
+
+# Variables de entorno
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+
+# Archivos de prueba
+test_conexion.py
+test_*.py
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
